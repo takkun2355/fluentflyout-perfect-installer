@@ -1,0 +1,21 @@
+
+[package]
+name = "fluentflyout-installer"
+version = "1.2.0"
+edition = "2021"
+build = "build.rs"
+
+[dependencies]
+anyhow = "1"
+hex = "0.4"
+indicatif = "0.17"
+regex = "1"
+reqwest = { version = "0.12", features = ["blocking", "rustls-tls", "json"] }
+scraper = "0.22"
+serde_json = "1"
+sha2 = "0.10"
+winreg = "0.55"
+zip = { version = "2.2", default-features = false, features = ["deflate"] }
+
+[build-dependencies]
+winres = "0.1.12"
